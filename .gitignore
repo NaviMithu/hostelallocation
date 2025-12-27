@@ -60,6 +60,11 @@ HELP.md
 *.bak
 *.backup
 
+# Documentation guides (not needed in repo)
+hostelallocation/AOP_GUIDE.md
+hostelallocation/CONNECTION_GUIDE.md
+hostelallocation/POSTMAN_API_GUIDE.md
+
 # Archives
 *.zip
 *.tar
